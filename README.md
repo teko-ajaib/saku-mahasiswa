@@ -13,8 +13,8 @@ Pastikan lingkungan pengembangan berikut sudah terpasang di komputer Anda:
 
 ### 1. Clone Repositori
 ```bash
-git clone <URL_REPOSITORI_GITHUB_KELOMPOK>
-cd <NAMA_FOLDER_PROYEK>
+git clone https://github.com/teko-ajaib/saku-mahasiswa.git
+cd saku-mahasiswa
 ```
 
 ### 2. Pasang Dependensi Flutter
